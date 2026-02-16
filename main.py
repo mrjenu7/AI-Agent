@@ -9,7 +9,7 @@ load_dotenv()
 def main():
     model = ChatOpenAI(temperature=0)
     tools = []
-    agent_executor = create_react_agent(model, tools)
+    #agent_executor = create_react_agent(model, tools)
     
     print("Hello from ai-agent! Type 'exit' to exit.")
     print("Ask me to perform calculations.")
